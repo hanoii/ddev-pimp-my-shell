@@ -1,7 +1,7 @@
 name: pimp-my-shell
 repository: .
 version: ""
-install_date: "2026-12-13T17:56:17Z"
+install_date: "2026-12-18T10:26:21-03:00"
 project_files:
     - config.pimp-my-shell.yaml
     - commands/

@@ -298,7 +298,7 @@ FROM pimp-my-shell-base AS pimp-my-shell-delta
 SHELL ["/bin/bash", "-c"]
 RUN <<EOF
 set -eux
-DELTA_VERSION=0.25.0
+DELTA_VERSION=0.26.3
 AARCH=$(uname -m)
 curl-pimp-my-shell -o delta.tar.gz https://github.com/dandavison/delta/releases/download/${DELTA_VERSION}/delta-${DELTA_VERSION}-${AARCH}-unknown-linux-gnu.tar.gz
 tar -zxf delta.tar.gz --strip-components=1 -C /opt
@@ -343,7 +343,7 @@ RUN <<EOF
 set -eux
 apt-get update
 apt-get install -y --no-install-recommends libevent-dev ncurses-dev build-essential bison pkg-config
-TMUX_VERSION=3.8a
+TMUX_VERSION=3.8b
 mkdir -p /opt/tmux
 cd /opt/tmux
 curl-pimp-my-shell -o tmux.tar.gz "https://github.com/tmux/tmux/releases/download/${TMUX_VERSION}/tmux-${TMUX_VERSION}.tar.gz"
